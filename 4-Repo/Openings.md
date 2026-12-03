@@ -60,3 +60,6 @@ Is this seriously the most efficient method for allocating scarce resources? Whe
 
 I want to give you the opportunity to either convince me I'm wrong or to admit that you're wrong, or some combination thereof. When you refuse to engage in either of these then there is a problem that words will not solve. 
 
+Re Christians: 
+You people give the impression that you have incomplete knowledge and acknowledge that you can be wrong about the world and are open to learn. But I think this is a false impression. I think you believe you have all the answers you need and in reality you are closed to anything that does not fit your preconceived ideas about the world. 
+

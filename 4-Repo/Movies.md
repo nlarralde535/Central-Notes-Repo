@@ -22,6 +22,8 @@ Let's Scare Jessica to Death (1971)
 Along with the Gods: The Two Worlds (2018)
 Death Does Not Exist
 The Mimic (2020)
+The Living Dead Girl (1982)
+Last Shift (2014)
 
 # Books
 My Year of Rest and Relaxation, Ottessa Moshfegh
