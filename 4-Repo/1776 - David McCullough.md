@@ -12,6 +12,12 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 # NOTES
 
+## Disk 5
+
+54:00
+British commander worries that the Americans might not meet them in openly in battle:
+"...if the Americans do not meet us in general action and only defend then our work will never be done"
+
 ## Disk 4
 
 55:20

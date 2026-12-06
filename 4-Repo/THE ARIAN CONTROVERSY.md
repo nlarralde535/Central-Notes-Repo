@@ -35,4 +35,5 @@ FROM #bbb
 ```
 
 # LOG
-...
+2026-12-06
+While listening to [this lecture](https://youtu.be/XRCSWGFt1Fk?is=L4xfpVRTwVumAIQI) it occurred to us that the principal detail of the Arian Controversy we should focus on is the phrase "begotten not made" in reference to the origin of Jesus. What is the difference between "to beget" and "to make", and is this difference found in the Bible?

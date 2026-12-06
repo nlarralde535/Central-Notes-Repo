@@ -26,6 +26,18 @@ The point about good works also came up during the Men's Breakfast group discuss
 Glen, during Bible study, in the context of talking  about the Czech mission team, Glen mentioned the importance of getting out of one's comfort zone, and of being uncomfortable. This has come up a handful of times, including in the context of interacting with people of other faiths. POINT: This is good for us because discomfort is what I intend to bring.
 
 # Christ the King Lutheran 
+2026-12-06
+Romans 2:1-16
+ - judgment vs discernment 
+ - "What about people who work as judges?" --> "We shouldn't conflate human law with God's law"
+
+Re Romans 2:1, I asked whether there is a definition for "passing judgement", and there seemed to be none. Someone read form their ESV version and the term "unjust judgement" came up, which does not clear the matter up.
+
+Re Romans 2:7, I asked whether it is clear what "persistence in doing good" means or looks like. The answer seemed to be "Jesus", and some back-and-forth about the biblical law, the discussion moved on without really answering the question.
+
+Re Romans 2:14, discussion of conscience came up in the context of folks who have not been preached to. "As believers it's hard to tell the difference between conscience and the Holy Spirit"
+
+
 2026-09-20
 A thought we had while sitting around this circle of people talking about chapter 65 of Isaiah and hearing folks mention these ancient people "turning away from God" and worshiping false idols: why doesn't God just instill an understanding in every person of the nature of the supernatural (God and his position as ultimate creator of the universe) from the time they're born? The obvious rebuttal to this (which someone in this discussion just mentioned) is the concept of individuals having free will: God gives everyone the opportunity to "seek him out". What makes this ridiculous is the attitude of righteous anger God shows towards those people who don't seek him. God seems totally surprised and blindsided by the fact that some of his critters, ambling around his world with little more than knowledge of what their material senses tell them is so, will not identify him as the needle in the haystack of conscious input. 
 

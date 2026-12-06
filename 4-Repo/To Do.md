@@ -14,9 +14,7 @@ This Plate captures all to-do tasks that do not pertain to the other two Plate c
  - [ ] plan ⚡ interview 
  - [x] buy laptop
      - [ ] fix our Dell 5400
- - [ ] pick up carpet shampoo machine
-     - [ ] shampoo carpet
-
+ - [ ] call Marblestone about charge
 # To Buy
-- [x] keyboard for Dell 5400
-- [x] battery for Dell 5400
+- [ ] 2nd shower bath mat 
+- [ ] Basic Criminal Procedure (https://www.thriftbooks.com/w/basic-criminal-procedure-american-casebook-series_wayne-r-lafave_yale-kamisar/482025/?resultid=21a53b51-c214-429b-b6eb-107196e8053d)
