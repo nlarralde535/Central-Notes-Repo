@@ -12,7 +12,22 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 # NOTES
 
+## Disk 6
+
+
+
+12:40
+Chapter 5 begins
+
+7:40
+Nathaniel Green in a report written to George Washington on August 15 described further issues integrating troops from outside the New York area:
+    "the troops coming to Long Island besides being  poorly trained and poorly equipped, were strangers to the ground." They have no familiarity with the lay of the land."
+
+
 ## Disk 5
+
+1:00:00 - 1:04:00
+The British fleet carried mandate to both fight and broker peace. Admiral Howe 3 times sent a delegation under a white flag to meet the rebels, with a letter addressed to "George Washington, Esq.", and each time Washington refused to read the letter that failed to address him but the title given him by Congress 
 
 54:00
 British commander worries that the Americans might not meet them in openly in battle:
