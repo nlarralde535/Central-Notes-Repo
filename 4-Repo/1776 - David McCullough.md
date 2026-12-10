@@ -14,7 +14,9 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 ## Disk 6
 
-
+18:45
+British troops landing on Long Island noticing how affluent the Americans were: 
+    The Hessian and British troops alike were astonished to find Americans blessed with such abundance, substantial farm houses and fine furnishings. 'In all the fields the finest fruit is to be found' Lt. Von Barteleiben wrote ... To many of the British such affluence as they saw on Long Island was proof that the Americans  had indeed grown rich at the Expense of Great Britain. If fact the Americans of 1776 enjoyed a higher standard of living that anyone else in the world. ... How people with so much would ever choose to revel against living in their own land would ever choose to rebel against the ruler God had chose to put over them, and thereby bring down such devastation upon themselves, was for the invaders incomprehensible
 
 12:40
 Chapter 5 begins

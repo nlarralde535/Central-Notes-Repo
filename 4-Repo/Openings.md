@@ -63,3 +63,7 @@ I want to give you the opportunity to either convince me I'm wrong or to admit t
 Re Christians: 
 You people give the impression that you have incomplete knowledge and acknowledge that you can be wrong about the world and are open to learn. But I think this is a false impression. I think you believe you have all the answers you need and in reality you are closed to anything that does not fit your preconceived ideas about the world. 
 
+Re Capitalism
+Presumably you've done a cost-benefit analysis of the various economic systems and have determined Capitalism to be the best, right? Describe some of the costs associated with Capitalism, costs which are outweighed by the benefits of Capitalism. ....can you name any costs? 
+
+
