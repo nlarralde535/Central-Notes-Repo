@@ -1,5 +1,6 @@
 # Tech
 
+### Primary
 ```mermaid
 flowchart LR
 subgraph P1 [Tech - Linux]
@@ -62,8 +63,9 @@ flowchart LR
 
 R1[1776, McCollough]
 R2[American Creation, Ellis]
+R3[YouTube Playlist - General History]
 
-R1 --> R2
+R1 --> R2 ---|"| gate"| R3
 ```
 
 ```dataview
