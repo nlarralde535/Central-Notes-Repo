@@ -14,6 +14,12 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 ## Disk 6
 
+~35:00
+British commanders Clinton and Howe planned to encircle the rebel army
+
+~22:00
+Washington's letter to the troops in and around New York in anticipation of British offensive: "the enemy intends to make slaves of you"
+
 18:45
 British troops landing on Long Island noticing how affluent the Americans were: 
     The Hessian and British troops alike were astonished to find Americans blessed with such abundance, substantial farm houses and fine furnishings. 'In all the fields the finest fruit is to be found' Lt. Von Barteleiben wrote ... To many of the British such affluence as they saw on Long Island was proof that the Americans  had indeed grown rich at the Expense of Great Britain. If fact the Americans of 1776 enjoyed a higher standard of living that anyone else in the world. ... How people with so much would ever choose to revel against living in their own land would ever choose to rebel against the ruler God had chose to put over them, and thereby bring down such devastation upon themselves, was for the invaders incomprehensible

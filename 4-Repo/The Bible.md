@@ -14,4 +14,8 @@ We don't need to read the entire Bible, rather focus on the following
  - books written by Paul
      - Romans (identified as important during CTK Lutheran bible study)
 
+Questions to answer: 
+1. What are the things to do (Romans 2)? 
+2. What role does old testament Jewish law play?
+
 # Log
