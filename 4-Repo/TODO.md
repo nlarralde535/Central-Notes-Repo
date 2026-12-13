@@ -1,3 +1,7 @@
+---
+tags: 
+ - Plate/this
+---
 # Status: todo
 ```dataview
 TABLE duedate, category, priority

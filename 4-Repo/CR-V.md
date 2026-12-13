@@ -1,3 +1,7 @@
+---
+tags: 
+ - Plate/this
+---
 # [[Basic Info]] 
 
 ---

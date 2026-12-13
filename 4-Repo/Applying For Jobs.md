@@ -10,8 +10,19 @@ createdDate: 01-03-2026
 ## Description:
 We have to make this a regular, weekly thing until we get a new job. And even then, we will make this a regular thing going forward. 
 
-**7-14-2026:**
-instead of applying via the job boards we should do an Internet search for "software companies in <State | region>" and then check the open positions those companies have listed in their careers pages. 
+**2026-12-10**
+We failed the Syllogist interview, we were not able to adequately discuss technical details of Playwright and Javascript as well as API-related topics. We got feedback from the interviewer, they suggested we review the following
+ -  Javascript fundamentals: Classes, asynchronous 
+ -  Typescript fundamentals
+ -  API testing: REST, gRPC, & API testing with Playwright
+ -  API authentication: reusable sessions and token storage solutions
+ -  Playwright Annotations and their role in CI
+ -  Performance testing: k6, JMeter, etc
+
+**2026-09-25**
+We need to determine a way to present our [[Tech - Software Development Philosophy]] work to employers. 
+My initial thought is to simply create a React app that displays our reading progression, as well as the notes we've take so far on the books we've read. 
+We can make a separate repo for this so that the GitHub Pages page will be unique. 
 
 **2026-09-09:**
 The following tree illustrates the shit we need to look at before we can finally update our resumes in a way that we will be able to discuss in interviews: 
@@ -28,12 +39,13 @@ The following tree illustrates the shit we need to look at before we can finally
          - [x] events
          - [x] Hooks
 
-**2026-09-25**
-We need to determine a way to present our [[Tech - Software Development Philosophy]] work to employers. 
-My initial thought is to simply create a React app that displays our reading progression, as well as the notes we've take so far on the books we've read. 
-We can make a separate repo for this so that the GitHub Pages page will be unique. 
+
+**7-14-2026:**
+instead of applying via the job boards we should do an Internet search for "software companies in <State | region>" and then check the open positions those companies have listed in their careers pages. 
+
 
 ---
+
 # Log
 2026-11-14
 Done

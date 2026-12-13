@@ -1,4 +1,4 @@
-# Tech
+# Tech  ( [[Tech Plates map]] )
 
 ### Primary
 ```mermaid

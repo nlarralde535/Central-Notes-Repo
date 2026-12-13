@@ -1,3 +1,7 @@
+---
+tags: 
+ - Plate/this
+---
 ```dataview
 LIST
 FROM #Note/BathroomMirror

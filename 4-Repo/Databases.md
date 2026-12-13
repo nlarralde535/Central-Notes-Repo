@@ -14,7 +14,7 @@ createdDate: "2026-09-07"
 # Sources
 ```dataview
 TABLE progressionPosition
-FROM #Note/Plate/_____/Source 
+FROM #Note/Plate/Tech/Resource/Databases
 SORT progressionPosition ASC
 ```
 
