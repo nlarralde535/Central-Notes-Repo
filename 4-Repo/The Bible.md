@@ -17,5 +17,6 @@ We don't need to read the entire Bible, rather focus on the following
 Questions to answer: 
 1. What are the things to do (Romans 2)? 
 2. What role does old testament Jewish law play?
+3. Does God say anything about humans using their brains to solve problems, in addition to paying for divine assistance?
 
 # Log
