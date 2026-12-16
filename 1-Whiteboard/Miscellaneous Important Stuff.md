@@ -64,3 +64,9 @@ From her substack About page:
     The U.S. economy has incredible strength and some deep structural problems. I use this newsletter to talk about both: explaining the economy and offering solutions to improve it.
     Many people in economics write to show how smart they are, but I like to write to show how smart you are. Economics is big, and nuanced, and there’s never one single right answer; but it’s not hard.
     My goal in writing Kedits isn’t to persuade, but to inform. I want to empower readers to feel like they can understand what’s going on in the economy and feel optimistic that it can be better. 
+
+# Deportation Data Project 
+https://deportationdata.org/index.html
+We came across this resource while reading news articles. From the About page 
+    We seek and post public immigration enforcement data in the United States. We focus particularly on event-level data, with one row for each enforcement action (i.e. each arrest or each detention), and we obtain updates to the datasets we post as often as we can.
+    We post data as soon as we can after we receive it and verify its contents, and we do not hold data back for our own use: we only begin analyzing data after we have posted it. We do not charge for accessing data,1 and we do not provide preferential access to anyone.

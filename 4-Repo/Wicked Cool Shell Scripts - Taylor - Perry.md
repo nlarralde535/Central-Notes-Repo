@@ -10,7 +10,7 @@ createdDate: 2026-06-23
 Digital book in our Google Drive
 **6/21/2026:** This will be a good practical review of the material in in [[How Linux Works]]. NOTE: At this point it would be good to also briefly review Sed One-Liners and Awk One-Liners. 
 
-BOOKMARK: Page 90
+BOOKMARK: Page 107
 
 
 # Vocabulary Terms
@@ -20,6 +20,7 @@ BOOKMARK: Page 90
 - parameter expansion: see `bash(1)` Parameter Expansion
 - `setuid`: sets the effective user ID of the calling process (see setuid(2))
 - `(cmd)` vs. `$(cmd)`:  subshell isolated group vs. command substitution
+- pipes `|` vs. redirection `>`
 
 
 
@@ -27,11 +28,40 @@ BOOKMARK: Page 90
  - basename 
  - dirname
  - tr 
- - 
+ - eval (`bash(1)`)
 
 
 
 # Notes: 
+Page 100
+The following loop + redirected input construct lets you feed a file into a loop to be processed line-by-line
+```
+while read input 
+do
+   .
+   .
+   .
+done < $myfile
+```
+This takes a line from `$myfile` and saves it to `$input`at each iteration.
+"It turns out that every major block construct acts as its own virtual subshell, so this file redirection is valid" (Page 98)
+
+
+Page 98
+We noticed this line
+```
+  echo "${linecount}: $line"
+```
+and stopped to understand why `${}` was used for one variable and not the other. The answer comes from the `bash(1)` section for Parameter Expansion: 
+    The parameter name or symbol to be expanded may be enclosed in braces, which are optional but serve to protect the variable to be expanded from characters immediately following it which could be incorrectly interpreted as part of the name. ... The braces are required when 'parameter' ... is followed by a character which is not to be interpreted as parts of its name.
+
+
+Page 93
+"The rest of the `addagenda` script has nothing particularly complex happening in it; the bulk of it is devoted to error tests for bad data formats. ... The ratio of error-checking code to actual functional code is pretty typical of a well-written program"
+
+
+
+
 Page 66
 Subshells `$()` automatically inherit any functions defined in the shell that spawned them
 

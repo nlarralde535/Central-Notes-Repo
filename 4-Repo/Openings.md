@@ -66,4 +66,6 @@ You people give the impression that you have incomplete knowledge and acknowledg
 Re Capitalism
 Presumably you've done a cost-benefit analysis of the various economic systems and have determined Capitalism to be the best, right? Describe some of the costs associated with Capitalism, costs which are outweighed by the benefits of Capitalism. ....can you name any costs? 
 
+Re religion
+I don't believe in separation of church and state, I think that statement misses the point about where both the church and the state reside, which is inside the mind of every person that makes up each body. That said, I no more wish to live under Muslim sharia law than under a Christian theocracy. And my sense after listening to you all is that your imagination for a well-ordered society does not extend beyond that of a society wherein everyone thinks and acts like you. 
 
