@@ -10,6 +10,23 @@ createdDate: 01-03-2026
 ## Description:
 We have to make this a regular, weekly thing until we get a new job. And even then, we will make this a regular thing going forward. 
 
+**2026-12-18**
+Regarding our career, this is the basic plan: 
+```mermaid
+flowchart TD
+X1[continue working at WebPros]
+Branch{Laid off or fired?}
+X2[IBEW JATC]
+X2.1[continue studying tech and applying]
+X3[Continue saving and applying]
+    
+X1 --> Branch
+Branch -->|Yes| X2
+X2 --> X2.1
+Branch -->|No| X3
+```
+
+
 **2026-12-10**
 We failed the Syllogist interview, we were not able to adequately discuss technical details of Playwright and Javascript as well as API-related topics. We got feedback from the interviewer, they suggested we review the following
  -  Javascript fundamentals: Classes, asynchronous 
@@ -47,6 +64,25 @@ instead of applying via the job boards we should do an Internet search for "soft
 ---
 
 # Log
+2026-12-18
+Note: 
+We have been following the procedure outlined in the **7-14-2026:** note above and it feels like a waste of time because we are finding very few jobs posts for jobs we're realistically qualified for. The time we're spending sifting through company careers pages can be better spent learning and improving our skills. 
+
+Instead let's simply focus on the following when we spend time submitting applications:
+ - comb LinkedIn job notification emails
+ - reply to LinkedIn recruiter messages
+ - comb Ziprecruiter job notification emails
+The idea here ^ is to be submitting a steady consistent drip of applications, max 5 per session. This will consume minimal time, but allow us to remain actively applying. (We should have been doing this all along)
+
+That said,we should do a could of things first: 
+ - make more LinkedIn job post alerts
+ - make more Ziprecruiter job post alerts
+ - update Dice profile
+ - update Robert Half profile
+
+
+
+
 2026-11-14
 Done
  - added links to GitHub repos to our resume:

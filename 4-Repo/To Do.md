@@ -17,6 +17,8 @@ This Plate captures all to-do tasks that do not pertain to the other two Plate c
  - [x] call Marblestone about charge
  - [ ] make vocab notes from this video: https://youtu.be/6lAAhNGTSvQ?is=tZiph99pBhMXn5qa
  - [ ] make notes from this video: https://youtu.be/86mXf3vgb_8?is=cmVGsDbnv7bsSnlR
+ - [ ] get access to Vanguard account
+     - [ ] check interest rate on the standard "staging" account
 # To Buy
 - [ ] 2nd shower bath mat 
 - [ ] Basic Criminal Procedure (https://www.thriftbooks.com/w/basic-criminal-procedure-american-casebook-series_wayne-r-lafave_yale-kamisar/482025/?resultid=21a53b51-c214-429b-b6eb-107196e8053d)
