@@ -12,9 +12,33 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 # NOTES
 
+## Disk 8
+
+
 ## Disk 7
 
+1:03:44
+An observer at the Battle of Brooklyn/Long Island Joseph Reed:
+    "But it was a struggle now for [Joseph Reed] to offer even a fragment of hope. It was the sluggards and skulkers, the tavern Patriots and windy politicians who evoked a wrath he could not contain: 'When I look round and see how few of the numbers who talk so largely of death and honor are around me, and that those who are here are those from whom it was least expected, I am lost in wonder and surprise. Your noisy sons of liberty are, I find, the quietest in the field.' "
 
+55:10
+Chapter 6 begins 
+
+51:30
+Note the way in which the defeat at Brooklyn/Long Island and the subsequent American retreat are simultaneously characterized by published statements like "Providence favored us" as well as "loud speaking testimonies of the displeasure and anger of Almighty God against a sinful people."
+
+48:45
+"In testimony before Parliament, General Cornwallis refused to say that the Brooklyn lines could have been taken immediately by a frontal attack. ... The Americans had wanted another Bunker Hill. Howe, remembering Bunker Hill, had no desire to squander lives with another bloody frontal assault on an army dug in on a hill if, with a little patience, that same hill could be taken by less costly means."
+
+15:00
+Captain Jewett mentioned previously received his bayonet wounds after having been taking prisoner. 
+    "Accounts of British Scottish and Hessian soldiers bayoneting American soldiers after they had surrendered were to become common place. A letter supposedly written by a British officer stated 'You know all stratagems are lawful in war, especially against such vile enemies to their king and country' "
+This ^ letter published in the Massachusetts Spy however was likely a fake, published as anti-British propaganda. 
+    "Numbers of Americans soldiers were indeed severely beaten after surrendering...but no mass atrocities were committed"
+
+14:10
+Jabez Fitch, after his men were surrounded and taken prisoner by the British after the route at the battle of Long Island, attempted to comfort his "friend and company commander Captain John Jewett" who had been bayoneted in the chest and stomach and was in excruciating pain. Fitch recalls: 
+    "The captain was sensible of his being near his end, often repeating that it was hard work to die"
 
 
 ## Disk 6
