@@ -69,3 +69,7 @@ Presumably you've done a cost-benefit analysis of the various economic systems a
 Re religion
 I don't believe in separation of church and state, I think that statement misses the point about where both the church and the state reside, which is inside the mind of every person that makes up each body. That said, I no more wish to live under Muslim sharia law than under a Christian theocracy. And my sense after listening to you all is that your imagination for a well-ordered society does not extend beyond that of a society wherein everyone thinks and acts like you. 
 
+On Bullshiting & unseriousness
+You say things like "guns don't kill people, people kill people", but police regularly justify killing citizens due to the presence of a firearm. Meanwhile, you are in favor of a total ban on abortion, presumably believing that making the procedure illegal will stop anyone from getting one. 
+
+"There are more millionaires today than at any point in the past" ...ok, this is a metric, are you prepared to expand on this metric, or do you have any other metrics besides this to support your assertion that "capitalism good"? Or is this just some catchy bumper sticker phrase that someone told you which sounds good?

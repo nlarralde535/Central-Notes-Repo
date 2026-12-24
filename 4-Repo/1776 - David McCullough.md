@@ -14,7 +14,29 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 ## Disk 8
 
+48:10
+    [Washington] understood the fear there wss among Congress and among the people of a standing army. But he thought the evils imagined were remote. On the other hand, were there to be no standing army, the cause of independence faced ruin. He wanted rules and regulations adopted. Punishments made more severe. But as Washington had no way of knowing, Congress had already acted on most of what he wanted, due largely to the efforts of John Adams as head of the Board of War
 
+46:55 
+THE WASHINGTON QUOTE
+"Enflamed by passion, stirred by patriotism, men will fly hastily to arms. But to expect the bulk of an army to serve on selflessly come what may once the first emotions subsided, would be to look for what never did and, I fear, what never will happen. 
+
+To place any reliance on militia is assuredly resting upon a broken staff. Men just dragged from the tender scenes of domestic life, unaccustomed to the din of arms ... followed by a want of confidence in themselves when opposed to troops regularly trained ... makes them timid. ""
+
+
+
+44:20
+Washington's lament re: the fledgling army
+    Washington knew the problem with the army was not so much the men in the ranks, but those who led them. "The war is to be no work or a day" he warned, "and must be carried on systematically." Good officers were mandatory, and the only means to get good officers was to establish the army on a permanent footing. There must be an end to short-term enlistments. Officers must be better paid, better trained, offered...the promise of free land
+
+44:00 - 46:00
+Story of Connecticut private Ebenezer Leffingwell who was court martialed for running away from battle, then raising his musket at Officer Reed when ordered to stop. He was found guilty of "cowardice, and presenting his firelock at a superior officer".  He was later pardoned by Washington, at the urging of Reed.
+    "The next such offender will suffer death without mercy" warned Washington. "To attempt to introduce discipline and subordination into a new army must always be a work of much difficulty" Reed wrote to his wife. "But where the principles of democracy so universally prevail, where so great an equality and so thorough a leveling spirit predominates, either no discipline can be established, or he who attempts it must become odious and detestable."
+
+
+38:45
+On the great fire that almost burned down New York, and Washington's private feelings about the fire
+...it was never determined, then or later, that the Great Fire was anything other than accidental. Washington in his report to Congress called it an accident. Writing privately to Lund Washington however, he allowed that 'Providence, or some good honest fellow, has done more for us than we were disposed to do for ourselves.'
 ## Disk 7
 
 1:03:44
