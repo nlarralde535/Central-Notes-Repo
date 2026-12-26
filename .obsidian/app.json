@@ -34,5 +34,11 @@
   ],
   "readableLineLength": false,
   "promptDelete": false,
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "mobileNavbarCommands": [
+    "zk-prefixer",
+    "app:show-tab-switcher",
+    "app:go-back",
+    "app:go-forward"
+  ]
 }

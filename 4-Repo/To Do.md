@@ -15,7 +15,7 @@ This Plate captures all to-do tasks that do not pertain to the other two Plate c
  - [x] buy laptop
      - [ ] fix our Dell 5400
  - [x] call Marblestone about charge
- - [ ] make vocab notes from this video: https://youtu.be/6lAAhNGTSvQ?is=tZiph99pBhMXn5qa
+ - [x] make vocab notes from this video: https://youtu.be/6lAAhNGTSvQ?is=tZiph99pBhMXn5qa
  - [ ] make notes from this video: https://youtu.be/86mXf3vgb_8?is=cmVGsDbnv7bsSnlR
  - [ ] get access to Vanguard account
      - [ ] check interest rate on the standard "staging" account
