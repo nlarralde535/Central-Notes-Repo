@@ -74,13 +74,11 @@ s3 & s5 -.-> s4
 
 # Relevant Plates:
 The following Plates represent subjects and tasks that correspond to graph nodes **1b**, **1c**, and **1d** above.
-
 ```dataview
 TABLE isActive AS "Active?", focusedSource AS "In-Focus Resource", AP
 FROM #Plate/WhatToDo
 SORT isActive DESC
 ```
-
 
 
 # Relevant Notes: 
@@ -89,7 +87,6 @@ LIST
 FROM #Note/WhatToDo or #Note/HowToBe
 SORT createdDate DESCENDING 
 ```
-
 # Relevant Books 
 
 ```dataview
@@ -98,9 +95,19 @@ FROM #Book/Plate/WhatToDo
 SORT createdDate DESCENDING 
 ```
 
-
----
 # Log
+2026-12-26
+Note: 
+We added a new note called [[Our Philosophy]] which is meant to be the staging area for notes and ideas related to philosophy which we believe we should incorporate into our system of How to Be. 
+
+Also, here we are beginning the practice of cutting & pasting the `To Do` section from the previous Log entry into the newest Log entry. This way, going  forward there's only ever 1 copy of the `To Do` list, and it's always at the top of the Log. 
+
+To Do
+ - begin working on [[QUESTIONS]] and [[Test Questions]]
+ - write the [[Blindsight + On Bullshit]] summary 
+ - read the Bible & biblical criticism
+ - 
+
 2026-11-15
 Done:
  - We refined and expanded this organizational note:
@@ -108,11 +115,6 @@ Done:
      -  added descriptions/summaries to the **What we are doing** and **Relevant Plates** sections
      -  added [[Bible and Religion]] Plate
      -  added resources to [[History]] Plate (McCollough and Ellis)
-To Do
- - begin working on [[QUESTIONS]] and [[Test Questions]]
- - write the [[Blindsight + On Bullshit]] summary 
- - read the Bible & biblical criticism
-
 
 
 2026-10-04

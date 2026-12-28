@@ -73,3 +73,9 @@ On Bullshiting & unseriousness
 You say things like "guns don't kill people, people kill people", but police regularly justify killing citizens due to the presence of a firearm. Meanwhile, you are in favor of a total ban on abortion, presumably believing that making the procedure illegal will stop anyone from getting one. 
 
 "There are more millionaires today than at any point in the past" ...ok, this is a metric, are you prepared to expand on this metric, or do you have any other metrics besides this to support your assertion that "capitalism good"? Or is this just some catchy bumper sticker phrase that someone told you which sounds good?
+
+On missing the point
+You bring up Stalin and Communism and argue as though I am advocating for a replay of those event with with you believe you know well. You do this because you have no vocabulary for dealing with my actual point, which is a critique of the system you support. You don't have the means of criticizing your own position, you only know how to praise it.
+
+On Capitalism 
+We are told that jobs lost to technological advances today will be replaced with new, heretofore unimagined jobs tomorow, because this has happened with ever technological advance. It is also the case that when it comes to markets, past behavior is not necessarily and indication of future performance.
