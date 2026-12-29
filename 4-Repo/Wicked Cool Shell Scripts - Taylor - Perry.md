@@ -7,32 +7,45 @@ isInFocus: "Y"
 createdDate: 2026-06-23
 ---
 # Description
-Digital book in our Google Drive
-**6/21/2026:** This will be a good practical review of the material in in [[How Linux Works]]. NOTE: At this point it would be good to also briefly review Sed One-Liners and Awk One-Liners. 
+Digital book in our Google Drive**6/21/2026:** This will be a good practical review of the material in in [[How Linux Works]]. NOTE: At this point it would be good to also briefly review Sed One-Liners and Awk One-Liners. 
 
-BOOKMARK: Page 107
+BOOKMARK: Page 111
 
 
 # Vocabulary Terms
 - ANSI: American National Standards Institute 
-- compound command: see `bash(1)`
-- `source` or "sourcing" a shell script: see `bash(1)` "SHELL BUILTIN COMMANDS"
+- compound command: see `bash(1)`- `source` or "sourcing" a shell script: see `bash(1)` "SHELL BUILTIN COMMANDS"
 - parameter expansion: see `bash(1)` Parameter Expansion
 - `setuid`: sets the effective user ID of the calling process (see setuid(2))
 - `(cmd)` vs. `$(cmd)`:  subshell isolated group vs. command substitution
 - pipes `|` vs. redirection `>`
-
-
+- Bash special variables: `($0, $?, $#, $@, $$, $*, $-)`
+- `
+ - 
 
 # Useful commands
  - basename 
  - dirname
  - tr 
  - eval (`bash(1)`)
+ - file compression & compression commands
+     - `compress`
+     - `gzip` / `gunzip`
+     - `bzip2` / `bunzip2`
+- Bash built-in commands
+    - `shift`
+    - `trap`
+    - `unset`
+
 
 
 
 # Notes: 
+Page 111
+A clarifying use case for `eval` in a shell script: to `cat` a string with nested quotes
+"To force the shell to act as if the command were typed at a command line (where quotes are stripped once they have been utilized for `arg` parsing) use `eval` and all will work as desired."
+
+
 Page 100
 The following loop + redirected input construct lets you feed a file into a loop to be processed line-by-line
 ```

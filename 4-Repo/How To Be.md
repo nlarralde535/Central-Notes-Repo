@@ -83,3 +83,9 @@ When in discussions with opponents, do not have as your first objective the turn
 
 # Most (all?) arguments/positions succumb to nuance after enough scrutiny
 Scrutinize your own arguments and positions until it is clear where the nuance lies. 
+
+# Practice being uncomfortable
+Always be prepared to shed whatever comfort you're currently enjoying. Do not let a comfortable environment delay or deter you from doing what is right.
+
+# Never use a word word/term when you are not certain of it's meaning
+Be prepared to define every word/term you use

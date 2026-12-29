@@ -22,9 +22,12 @@ This Plate captures all to-do tasks that do not pertain to the other two Plate c
  - [ ] make note from this video Brooks Brown
  - [ ] HPV vaccine at HEB
  - [ ] take CR-V to shop
+     - possible exhaust leak causing intermittent P0141
+     - excessive vibration when in fear, when engine is at operating temp
+     - rough downshift from 2nd to 1st when engine is at operating temp
  - [ ] PROJECT: research Prius
 # To Buy
-- [ ] 2nd shower bath mat 
+- [ ] 2 more shower bath mats @DollarTree
 - [ ] Basic Criminal Procedure (https://www.thriftbooks.com/w/basic-criminal-procedure-american-casebook-series_wayne-r-lafave_yale-kamisar/482025/?resultid=21a53b51-c214-429b-b6eb-107196e8053d)
 - [ ] stuff for printer 🖨️ (see Garett's Discord message)
 
