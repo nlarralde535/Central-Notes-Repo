@@ -17,7 +17,11 @@ This Plate captures all to-do tasks that do not pertain to the other two Plate c
  - [x] call Marblestone about charge
  - [x] make vocab notes from this video: https://youtu.be/6lAAhNGTSvQ?is=tZiph99pBhMXn5qa
  - [ ] make notes from this video: https://youtu.be/86mXf3vgb_8?is=cmVGsDbnv7bsSnlR
- - [ ] get access to Vanguard account
+ - [x] get access to Vanguard account
+     - Post Office Return hold caused the account restriction. 
+     - called and got address changed to 3311 Golden Trials
+     - the hold will be lifted in 7 days
+     - schedule a call back on Jan 7th to reregister my account and get my username and reset password
      - [ ] check interest rate on the standard "staging" account
  - [ ] make note from this video Brooks Brown
  - [ ] HPV vaccine at HEB

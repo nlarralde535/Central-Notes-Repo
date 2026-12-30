@@ -12,6 +12,16 @@ This is for the purpose of historical context regarding the Constitutional Conve
 
 # NOTES
 
+## Disk 9
+
+27:20
+A note about the quantity of American soldiers available, followed by a brief summary of the war from August into the winter 1776.
+    The problem was but that there were too few American soldiers in the 13 states, there were plenty. But the states were reluctant to send the troops they had to help fight the war, preferring to keep them close to home. And especially as the war was not going well. 
+
+21:30
+begin Chapter 7
+
+
 ## Disk 8
 
 48:10
