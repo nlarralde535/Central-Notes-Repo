@@ -4,7 +4,7 @@ tags:
 priority: "A"
 isActive: "Y"
 correspondingTags:
-  - aaa
+  - Note/Plate/Tech/WorkStuff/Source
   - bbb
 createdDate: "2026-12-13"
 ---
@@ -25,7 +25,7 @@ We failed the Syllogist interview, we were not able to adequately discuss techni
 # Sources
 ```dataview
 TABLE progressionPosition
-FROM #Note/Plate/_____/Source 
+FROM #Note/Plate/Tech/WorkStuff/Source
 SORT progressionPosition ASC
 ```
 

@@ -9,7 +9,7 @@ createdDate: 2026-06-23
 # Description
 Digital book in our Google Drive**6/21/2026:** This will be a good practical review of the material in in [[How Linux Works]]. NOTE: At this point it would be good to also briefly review Sed One-Liners and Awk One-Liners. 
 
-BOOKMARK: Page 119
+BOOKMARK: Page 127
 
 
 # Vocabulary Terms
@@ -20,7 +20,7 @@ BOOKMARK: Page 119
 - `(cmd)` vs. `$(cmd)`:  subshell isolated group vs. command substitution
 - pipes `|` vs. redirection `>`
 - Bash special variables: `($0, $?, $#, $@, $$, $*, $-)`
-- `
+- `su` vs `sudo`
  - 
 
 # Useful commands
@@ -34,13 +34,32 @@ BOOKMARK: Page 119
      - `bzip2` / `bunzip2`
 - Bash built-in commands
     - `shift`
-    - `trap`
+    - `trap`       <-- !!
     - `unset`
+- `awk`
+- `cron`
+- `su`
 
 
 
 
 # Notes: 
+Page 131
+Creating user accounts on a Linux system is simply adding correctly formatted entries to the following  files: 
+ - /etc/passwd
+ - /etc/shadow
+ - /etc/group
+
+Page 128
+A handy loop for iterating over every user account on the system 
+```
+for account in $(cut -d: -f1 /etc/passwd)
+do
+  ...
+done
+```
+
+
 Page 111
 A clarifying use case for `eval` in a shell script: to `cat` a string with nested quotes
 "To force the shell to act as if the command were typed at a command line (where quotes are stripped once they have been utilized for `arg` parsing) use `eval` and all will work as desired."
