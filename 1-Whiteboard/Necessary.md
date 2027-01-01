@@ -53,6 +53,9 @@ I believe there is a range of relationships somewhere below the absolute best/id
 
 ### What I'm Looking For:
 
+Sweet, smart, intentional, always busy, affectionate, big on boundaries.
+Looking for someone mature and responsible to be sweet to. 
+
 I want to meet someone who I'm eager to be around. I want to be excited to see them.
 
 I want to meet someone who is better than me at things I'm interested in improving about myself. I want to follow someone's good example, while also providing my own good examples to be  followed. 

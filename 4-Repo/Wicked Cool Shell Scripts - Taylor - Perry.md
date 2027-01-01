@@ -9,7 +9,7 @@ createdDate: 2026-06-23
 # Description
 Digital book in our Google Drive**6/21/2026:** This will be a good practical review of the material in in [[How Linux Works]]. NOTE: At this point it would be good to also briefly review Sed One-Liners and Awk One-Liners. 
 
-BOOKMARK: Page 127
+BOOKMARK: Page 139
 
 
 # Vocabulary Terms
@@ -39,11 +39,27 @@ BOOKMARK: Page 127
 - `awk`
 - `cron`
 - `su`
+- `jobs`
+- `kill`
 
 
 
 
 # Notes: 
+Page 135
+Suspending a user account involves the following operations: 
+ - changing the account's password to one unknown to the user
+ - stopping (`HUP`, `KILL`) all jobs owned by the user
+ - "shutting off" all access to the user's home/ directory (`chmod 000 home/$user`)
+
+Page 134
+(As root) see which users are logged in using the `who` command. The command outputs the tty device each logged-in user is using. For any user `$user`,  you can send a message to that terminal device for them to see like so: 
+```
+cat << EOF > $(who | grep $user | awk  '{print $2}')
+  Hello there :wave:
+EOF
+```
+
 Page 131
 Creating user accounts on a Linux system is simply adding correctly formatted entries to the following  files: 
  - /etc/passwd

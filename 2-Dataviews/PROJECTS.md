@@ -10,7 +10,7 @@ SORT createdDate DESC
 ```dataview
 TABLE status, createdDate
 FROM #Project and -#Project/Template
-WHERE status = "todo"
+WHERE status = "todo" or status = "nil"
 SORT createdDate DESC
 ```
 
