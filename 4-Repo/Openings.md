@@ -79,3 +79,12 @@ You bring up Stalin and Communism and argue as though I am advocating for a repl
 
 On Capitalism 
 We are told that jobs lost to technological advances today will be replaced with new, heretofore unimagined jobs tomorow, because this has happened with ever technological advance. It is also the case that when it comes to markets, past behavior is not necessarily and indication of future performance.
+
+On guns
+I'm told that I should listen to those people who have lived under communism, to heed their warnings about communism coming  from first hand experience. 
+Consider Nevada State legislature Assemblymember Sandra Jauregui
+ - https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/41
+ - https://sandrafornevada.com/
+From her "Sandra For Nevada" page: 
+    A survivor of the [2017 Las Vegas mass shooting], Sandra turned personal tragedy into purpose, leading the fight for common sense gun safety laws to protect communities across our state. 
+Should we also listen to this woman in regards to more restrictive gun legislation?

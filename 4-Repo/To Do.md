@@ -36,6 +36,9 @@ This Plate captures all to-do tasks that do not pertain to the other two Plate c
 - [ ] 2 more shower bath mats @DollarTree
 - [ ] Basic Criminal Procedure (https://www.thriftbooks.com/w/basic-criminal-procedure-american-casebook-series_wayne-r-lafave_yale-kamisar/482025/?resultid=21a53b51-c214-429b-b6eb-107196e8053d)
 - [ ] stuff for printer 🖨️ (see Garett's Discord message)
+- [ ] reusable washable boot covers (Emily, Amazon)
+- [ ] better underwear 🩲 (All American Clothing, etc)
+- [ ] Pyrex dish lids
 
 
 # To Print 
